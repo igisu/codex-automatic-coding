@@ -6,7 +6,7 @@
 
 ## 新しい案件で使う
 
-1. [AGENTS.md](AGENTS.md) の参照先と停止条件を導入先の既存指示に統合します。既存システムでは [初期調査のプロンプト](docs/prompt.md) を使い、[システム構成](ARCHITECTURE.md) と [テスト標準](docs/testing.md) に実在するパス、起動方法、検証コマンドを記入します。
+1. [AGENTS.md](AGENTS.md) の参照先と停止条件を導入先の既存指示に統合します。既存システムでは [依頼文集の工程0](docs/prompts.md) を使い、[システム構成](ARCHITECTURE.md) と [テスト標準](docs/testing.md) に実在するパス、起動方法、検証コマンドを記入します。
 2. [仕様ひな形](templates/spec.md) を `docs/product-specs/機能名.md` に複製します。利用者の要望を機能に分け、受入条件と対象外を人と Codex で決め、[仕様一覧](docs/product-specs/index.md) に登録します。
 3. [依頼文集](docs/prompts.md) の調査用プロンプトを使い、実コードにある業務判断と影響先を調べます。判断が必要な箇所と、自律的に進められる範囲を決めます。
 4. 複雑な変更は [実行計画ひな形](templates/exec-plan.md) を `docs/exec-plans/active/機能名.md` に複製します。作業の進捗、判断履歴、残った課題もこの計画に書きます。
